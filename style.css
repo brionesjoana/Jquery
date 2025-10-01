@@ -204,6 +204,12 @@ body {
   align-items: center;
   gap: 40px;
 }
+@media (max-width: 768px) {
+  .about-container {
+    flex-direction: column;
+    text-align: center;    
+  }
+}
 
 .about-image {
   flex: 1;
