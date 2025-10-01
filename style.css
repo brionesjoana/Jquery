@@ -1,0 +1,316 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+  background-color: #111;
+  color: #fff;
+}
+
+/* Form Container */
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+}
+
+/* Form Box */
+.form-box {
+  background-color: rgba(0,0,0,0.6);
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+  width: 350px;
+  text-align: center;
+  color: #fff;
+}
+
+/* Form headings */
+.form-box h1 {
+  margin-bottom: 25px;
+  font-size: 2.5em;
+}
+
+/* Input */
+.input-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 40px 12px 15px;
+  border-radius: 50px;
+  border: none;
+  outline: none;
+  font-size: 1em;
+}
+
+.input-group i {
+  position: absolute;
+  top: 50%;
+  right: 15px;
+  transform: translateY(-50%);
+  color: #999;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 50px;
+  border: none;
+  background-color: #ff4b2b;
+  color: #fff;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #ff416c;
+}
+
+/* Links */
+.form-box p {
+  margin-top: 15px;
+}
+
+.form-box a {
+  color: #ff4b2b;
+  text-decoration: none;
+}
+
+.form-box a:hover {
+  text-decoration: underline;
+}
+
+/* Landing page styles */
+/* 🔥 RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+  background-color: #111;
+  color: #fff;
+  scroll-behavior: smooth;
+}
+
+/* 🔥 Navbar */
+.navbar {
+  background: rgba(0,0,0,0.9) !important;
+  padding: 15px 20px;
+}
+.navbar-brand {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #e10600 !important;
+  letter-spacing: 2px;
+}
+.navbar-nav .nav-link {
+  color: #fff !important;
+  margin: 0 12px;
+  position: relative;
+  transition: 0.3s;
+}
+.navbar-nav .nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background: #e10600;
+  transition: width 0.3s;
+}
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+.navbar-toggler {
+  border: none;
+}
+
+/* 🔥 Hero Section */
+.hero {
+  height: 100vh;
+  background: url('https://cdn.pixabay.com/photo/2020/10/04/05/12/porsche-5626398_1280.jpg') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  position: relative;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+.hero-content h1 {
+  font-size: 3.5em;
+  margin-bottom: 20px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+.hero-content p {
+  font-size: 1.3em;
+  margin-bottom: 30px;
+  color: #ddd;
+}
+.btn-main {
+  text-decoration: none;
+  background-color: #e10600;
+  color: #fff;
+  padding: 15px 35px;
+  border-radius: 50px;
+  font-size: 1.1em;
+  transition: 0.3s;
+}
+.btn-main:hover {
+  background-color: #ff2e2e;
+}
+
+/* 🔥 About Section */
+/* About Section */
+#about {
+  padding: 300px 20px;
+  background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-container {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  align-items: center;
+  gap: 40px;
+}
+
+.about-image {
+  flex: 1;
+  text-align: center;
+}
+
+.about-image img {
+  width: 500%;
+  max-width: 500px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #e10600;
+}
+
+.about-text p {
+  font-size: 1.2rem;
+  line-height: 1.7;
+  color: #ddd;
+}
+
+
+/* 🔥 Models Section */
+#models {
+  padding: 270px 20px;
+  text-align: center;
+}
+#models h2 {
+  font-size: 2.8em;
+  margin-bottom: 40px;
+  color: #e10600;
+}
+.cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.card-custom {
+  background: #1c1c1c;
+  border-radius: 15px;
+  overflow: hidden;
+  width: 300px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+  transition: transform 0.3s;
+}
+.card-custom:hover {
+  transform: translateY(-10px);
+}
+.card-custom img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.card-custom h3 {
+  margin: 15px 0 10px;
+  font-size: 1.5em;
+  color: #fff;
+}
+.card-custom p {
+  padding: 0 15px 20px;
+  font-size: 1em;
+  color: #bbb;
+}
+
+/* 🔥 Gallery */
+#gallery {
+  padding: 170px 20px;
+  text-align: center;
+  background: #1a1a1a;
+}
+#gallery h2 {
+  font-size: 2.8em;
+  margin-bottom: 40px;
+  color: #e10600;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+.gallery img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.6);
+  transition: transform 0.3s;
+}
+.gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255,255,255,0.2);
+}
+
+/* 🔥 Footer */
+footer {
+  background-color: #000;
+  padding: 25px 20px;
+  text-align: center;
+  font-size: 0.9em;
+  color: #888;
+}

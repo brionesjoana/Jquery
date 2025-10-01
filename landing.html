@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Porsche Landing Page</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Porsche</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#models">Models</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li class="nav-item"><button id="logoutBtn" class="btn btn-danger btn-sm ms-3">Logout</button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h1 id="welcomeMessage">Welcome!</h1>
+    <p>Experience the thrill of Porsche</p>
+    <a href="#models" class="btn-main">Explore Models</a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about-container">
+    <div class="about-image">
+      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaTVnazdoZWNlc215Ymp5M2I0bzZmeHp2ejhlNnQ2eDdsemF1cGxzeCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MgQDiH1UjsW25PFiyb/giphy.gif" alt="Porsche Car">
+    </div>
+    <div class="about-text">
+      <h2>About Porsche</h2>
+      <p>
+        Porsche is a German automobile manufacturer specializing in high-performance sports cars, SUVs, and sedans. 
+        Known for precision engineering, iconic design, and thrilling performance, Porsche continues to redefine automotive excellence.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="models">
+  <h2>Featured Porsche Models</h2>
+  <div class="cards">
+    <div class="card-custom">
+      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdzJ6cXB4b2hzcDFqempzNWwzd3VhZjA1YjloZzV6NnZscTd6Nm9jYSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/HnCnPrUKzmux62OMow/giphy.gif" alt="Porsche 911">
+      <h3>Porsche 911</h3>
+      <p>Iconic sports car with timeless design and performance.</p>
+    </div>
+    <div class="card-custom">
+      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZXRqZ3VjMTU4ZXc1NDRocHBxN2k1MTlmYW9nYnQ0bHc2OWtsM3A4NiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/UtPkarDI7QxxMHaVji/giphy.gif" alt="Porsche Taycan">
+      <h3>Porsche Taycan</h3>
+      <p>A fully electric sports sedan, high-performance EV.</p>
+    </div>
+    <div class="card-custom">
+      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZGY4enV0MjBzOXFkcjF6MTh0cDc2aWU1NHkzY3N0cDYzb2Z5eDRmbCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3og0ITiFXleak8hs2s/giphy.gif" alt="Porsche Panamera">
+      <h3>Porsche Panamera</h3>
+      <p>A luxury car sports sedan, larger with 4 doors.</p>
+    </div>
+     <div class="card-custom">
+      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaWFqczgxbzNjbTlzdW5rM2NlcHZlY2dhcTFhZnR5bWxmZWNrMHN3aCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l2A3N9ohgDPgoVKQJ7/giphy.gif" alt="Porsche Panamera">
+      <h3>Porsche 718</h3>
+      <p>A smaller sports car.</p>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" class="section">
+  <h2>Porsche Gallery</h2>
+  <div class="gallery">
+    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExem9qdnNmem9zanVqYWdseXFtZm8wdTF1cTZ0bGlsaWdmYTVwbXUyYSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l3q2xFuPPeBjligxy/giphy.gif" alt="Gallery Image 1">
+    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZm4xczVkZ2R0dGt0ZXF4djZtZDI3bGJmdnhzdnN3N3R2ZXNidjF1eSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/oyx5hCRJVBPtTRGMEj/giphy.gif" alt="Gallery Image 2">
+    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2kzOGlxZDNmZ3plNXdmYTZrY25yYTZkOXRlZDljamdudjYxcHVjdiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7beUQ6PEH9cP8xZh6B/giphy.gif" alt="Gallery Image 3">
+    <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NmVwczNuY2QxYjk5ZG15ZzZtZ2JlMzR3eXh1dWFha2VmMzR0NXJtciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7ziATnALQYSL3dTyu1/giphy.gif" alt="Gallery Image 1">
+    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNW52NHR6dGxjb2x5dHVhZXh0aHpid2N3OWM1OGc2ZWNiajk0ZGZ4ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/sDCma70RplcNG/giphy.gif" alt="Gallery Image 2">
+    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNW52NHR6dGxjb2x5dHVhZXh0aHpid2N3OWM1OGc2ZWNiajk0ZGZ4ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7J5Vc4DxHtWb6/giphy.gif" alt="Gallery Image 3">
+      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDJpZHhkNjhqdWI3bjlzbTFxMDFoZndoaWZ6MnA3OGYwcTVrc2NoYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ckzQipfwI9K3uJOOJi/giphy.gif" alt="Gallery Image 1">
+    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbThtbnlvcGExYjVkMGJudzc5NzlzYXkzZXNtODlsczNpY3p4Ym45bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/FQrKPsolkooUTalcMx/giphy.gif" alt="Gallery Image 2">
+    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZHpkeXgwcHk3NG9ydGFoZzR6cTlqcmllbWJpYW16YjFzdDE1cXA0cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/HnCnPrUKzmux62OMow/giphy.gif" alt="Gallery Image 3">
+    <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3MDQyNGNjc2xzc3R1NWY1aWIyaGg5cHp3dnJ0aTZmZGdzYjByZHFheSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/8BkpFk2auZTYXqijRV/giphy.gif" alt="Gallery Image 1">
+    <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3azh5MHdzMWY1ancyM3Z5a2xrNWZoYno5eGN4MjUxMzJ2OTNmYmdmaCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/BTrIDoJilDUuwiKFOr/giphy.gif" alt="Gallery Image 2">
+    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDJrZmp6aXpoY3Z4bHAzYTd5cHRxdmt1bWJjejE4M3B6aDI2bHhjdyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Kk80ZSxRCanOxjTDIv/giphy.gif" alt="Gallery Image 3">
+    </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 Porsche. All Rights Reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+
+<script>
+$(document).ready(function(){
+  const loggedInUser = localStorage.getItem('loggedInUser');
+  const savedUser = JSON.parse(localStorage.getItem('user'));
+
+  if(!loggedInUser){
+    window.location.href = 'index.html'; // redirect sa login kung walang user
+  } else {
+    let displayName = loggedInUser;
+
+    // Kung nag-login ang registered user
+    if(savedUser && loggedInUser.toLowerCase() === savedUser.email.toLowerCase()){
+      displayName = savedUser.name; // ipakita ang full name
+    }
+
+    $('#welcomeMessage').text(`Welcome, ${displayName}!`);
+  }
+
+  $('#logoutBtn').click(function(){
+    localStorage.removeItem('loggedInUser');
+    window.location.href = 'index.html';
+  });
+});
+
+</script>
+</body>
+</html>

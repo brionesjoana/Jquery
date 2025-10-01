@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.5/jquery.validate.min.js"></script>
+</head>
+<body>
+<div class="container">
+  <div class="form-box">
+    <h1>Login</h1>
+    <form id="loginForm">
+      <div class="input-group">
+        <i class="fas fa-user"></i>
+        <input type="text" name="username" id="username" placeholder="Username or Email" required>
+      </div>
+      <div class="input-group">
+        <i class="fas fa-lock"></i>
+        <input type="password" name="password" id="password" placeholder="Password" required>
+      </div>
+      <button type="submit">Login</button>
+    </form>
+    <p>Don't have an account? <a href="register.html">Register here</a></p>
+  </div>
+</div>
+
+<script>
+$(document).ready(function(){
+
+  const staticUser = {username: 'admin', password: '12345'};
+
+  $('#loginForm').validate({
+    rules: {
+      username: "required",
+      password: {
+        required: true,
+        minlength: 5
+      }
+    },
+    messages: {
+      username: "Please enter your username or email",
+      password: {
+        required: "Please provide a password",
+        minlength: "Password must be at least 5 characters"
+      }
+    },
+    submitHandler: function(form) {
+      const enteredUsername = $('#username').val().trim();
+      const enteredPassword = $('#password').val().trim();
+
+      const savedUser = JSON.parse(localStorage.getItem('user'));
+
+      if (
+        (enteredUsername.toLowerCase() === staticUser.username.toLowerCase() && enteredPassword === staticUser.password) ||
+        (savedUser && enteredUsername.toLowerCase() === savedUser.email.toLowerCase() && enteredPassword === savedUser.password)
+      ) {
+        localStorage.setItem('loggedInUser', enteredUsername);
+        window.location.href = 'landing.html';
+      } else {
+        alert('Invalid username or password');
+      }
+    }
+  });
+});
+</script>
+</body>
+</html>
